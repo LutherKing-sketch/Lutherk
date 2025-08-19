@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Lutherdark_bot initial"
+git branch -M main
+git remote add origin https://github.com/TON_USER/lutherdark_bot.git
+git push -u origin main
